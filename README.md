@@ -9,17 +9,17 @@ The methods implemented in this repository are presented in the following public
 1. **Collaborative Manipulation of Deformable Objects with Predictive Obstacle Avoidance**  
    B. Aksoy and J. T. Wen  
    *IEEE International Conference on Robotics and Automation (ICRA)*, 2024.  
-   [IEEE Xplore](https://ieeexplore.ieee.org/document/10609995) | [arXiv Preprint](https://arxiv.org/abs/2401.16560)
+   [IEEE Xplore](https://ieeexplore.ieee.org/document/10609995) | [arXiv Preprint](https://arxiv.org/abs/2401.16560) | [Supplementary Video](https://www.youtube.com/watch?v=2RD3GAzNAu8)
 
 2. **Planning and Control for Deformable Linear Object Manipulation**  
    B. Aksoy and J. T. Wen  
    *IEEE Transactions on Automation Science and Engineering (T-ASE)*, 2026.  
-   [IEEE Xplore](https://ieeexplore.ieee.org/document/11263850) | [arXiv Preprint](https://arxiv.org/abs/2503.04007)
+   [IEEE Xplore](https://ieeexplore.ieee.org/document/11263850) | [arXiv Preprint](https://arxiv.org/abs/2503.04007) | [Supplementary Video](https://www.youtube.com/watch?v=l8CFcjc-ilI)
 
 3. **Collaborative Human-Robot Manipulation for Composite Layup Applications**  
    B. Aksoy and J. T. Wen  
    Submitted to *IEEE Robotics and Automation Letters (RA-L)*, Special Issue on Robot Manipulation of Deformable Objects, 2026.  
-   [arXiv Preprint](https://arxiv.org/abs/2612.44311)
+   [arXiv Preprint](https://arxiv.org/abs/2612.44311) | [Supplementary Video](https://www.youtube.com/watch?v=c2BzJ2Y9vks)
 
 ## Ph.D. Dissertation
 
