@@ -1,14 +1,34 @@
-# Collaborative Manipulation of Deformable Objects 
-This repository includes the implementation of 
-- B. Aksoy, J. T. Wen, “Collaborative Manipulation of Deformable Objects with Predictive Obstacle Avoidance”,
-2024 IEEE International Conference on Robotics and Automation (ICRA), 2024.
-- B. Aksoy, J. T. Wen, “Planning and Control for Deformable Linear Objects,” submitted to IEEE Transactions on
-Automation Science and Engineering (T-ASE), 2025. [ArXiv Preprint: arXiv:2503.04007].
-- B. Aksoy, J. T. Wen, “Collaborative Human-Robot Manipulation for Composite Layup Applications”, to be submitted
+# Collaborative Manipulation of Deformable Objects
 
-as part of the PhD thesis:
-- "A unified architecture and control framework for safe and collaborative human-robot manipulation of deformable objects"
-https://hdl.handle.net/20.500.13015/7087
+This repository contains the implementation of the planning, modeling, and control frameworks developed for the safe and collaborative manipulation of deformable objects using robotic manipulators.
+
+## Related Publications
+
+The methods implemented in this repository are presented in the following publications:
+
+1. **Collaborative Manipulation of Deformable Objects with Predictive Obstacle Avoidance**  
+   B. Aksoy and J. T. Wen  
+   *IEEE International Conference on Robotics and Automation (ICRA)*, 2024.  
+   [IEEE Xplore](https://ieeexplore.ieee.org/document/10609995) | [arXiv Preprint](https://arxiv.org/abs/2401.16560)
+
+2. **Planning and Control for Deformable Linear Object Manipulation**  
+   B. Aksoy and J. T. Wen  
+   *IEEE Transactions on Automation Science and Engineering (T-ASE)*, 2026.  
+   [IEEE Xplore](https://ieeexplore.ieee.org/document/11263850) | [arXiv Preprint](https://arxiv.org/abs/2503.04007)
+
+3. **Collaborative Human-Robot Manipulation for Composite Layup Applications**  
+   B. Aksoy and J. T. Wen  
+   Submitted to *IEEE Robotics and Automation Letters (RA-L)*, Special Issue on Robot Manipulation of Deformable Objects, 2026.  
+   [arXiv Preprint](https://arxiv.org/abs/2612.44311)
+
+## Ph.D. Dissertation
+
+This work was developed as part of the following Ph.D. dissertation:
+
+**A Unified Architecture and Control Framework for Safe and Collaborative Human-Robot Manipulation of Deformable Objects**  
+Burak Aksoy  
+*Rensselaer Polytechnic Institute (RPI)*, 2025.  
+[Dissertation](https://hdl.handle.net/20.500.13015/7087)
 
 ## Installation
 On a ROS Noetic installed Ubuntu 20.04, download and run `install.bash`. 
